@@ -72,7 +72,7 @@ Download the TrueNAS ISO under **local** > **ISO Images**, then click **Create V
 | OS | The TrueNAS ISO |
 | System | Machine `q35`, BIOS `OVMF (UEFI)`, **Pre-Enroll keys** unticked, **Qemu Agent** ticked |
 | Disks | `32` GB on `local-lvm` |
-| CPU | `2` cores, type `host` |
+| CPU | `2` cores (type `host` is an option if you want the real processor's full features) |
 | Memory | `8192` MB, **Ballooning** unticked |
 | Network | `vmbr0` |
 

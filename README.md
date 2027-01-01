@@ -14,6 +14,8 @@ I started out wanting simple network storage. Along the way I learned how virtua
 - [ ] Immich for photos
 - [ ] Tailscale for access away from home
 
+![The TrueNAS dashboard, showing version 25.10.10 running with 2 cores and 8 GB of RAM](images/16-truenas-dashboard.png)
+
 ## Hardware and software
 
 | Part | What I used |
