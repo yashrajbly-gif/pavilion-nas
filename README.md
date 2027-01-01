@@ -61,6 +61,10 @@ My phone backs up to it automatically. When I took this screenshot, 4,498 of 13,
 
 <img src="images/18-immich-phone-backup.png" alt="The Immich app on my phone, with 4,498 of 13,652 photos and videos backed up" width="320">
 
+My iPhone and the NAS are both in my private Tailscale network:
+
+![My iPhone and TrueNAS listed in Tailscale, with emails and addresses hidden](images/19-tailscale-devices.png)
+
 - **Why Tailscale:** it's a private VPN, so only devices signed in to my account can connect. I don't have to open any ports on my router. Immich's own docs [warn against](https://docs.immich.app/guides/remote-access/) forwarding its port straight to the internet.
 - **Watch out for RAM:** Immich [needs at least 6 GB and recommends 8 GB](https://docs.immich.app/install/requirements/). The whole TrueNAS VM has 8 GB, so this is tight.
 
