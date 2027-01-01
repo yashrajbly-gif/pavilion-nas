@@ -126,6 +126,10 @@ I plan to add a pfSense firewall VM and a DNS server, `ns1`. My test VMs will si
 - **One drive means no protection.** If the 2 TB drive fails, everything on it is lost, so anything important needs a second copy somewhere else.
 - **USB is less reliable than an internal drive.** It can disconnect.
 
+## Contact
+
+Yashraj Bhardwaj, [yashrajbly@gmail.com](mailto:yashrajbly@gmail.com)
+
 ## About the photos
 
 Serial numbers, hardware IDs and the server's name are hidden. The `192.168.1.x` addresses only work inside my home network.
