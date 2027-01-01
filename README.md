@@ -11,8 +11,9 @@ I started out wanting simple network storage. Along the way I learned how virtua
 - [x] Proxmox installed and online
 - [x] TrueNAS installed in a VM and reachable on my home network
 - [ ] 2 TB drive set up as a storage pool with a shared folder
-- [ ] Immich for photos
-- [ ] Tailscale for access away from home
+- [x] Immich installed for photos
+- [x] Tailscale installed for private remote access
+- [ ] Immich tested from my phone away from home
 
 ![The TrueNAS dashboard, showing version 25.10.10 running with 2 cores and 8 GB of RAM](images/16-truenas-dashboard.png)
 
@@ -26,6 +27,7 @@ I started out wanting simple network storage. Along the way I learned how virtua
 | Hypervisor | Proxmox VE 9.3.1 |
 | NAS system | TrueNAS Community Edition 25.10.10 |
 | TrueNAS VM | 2 CPU cores, 8 GB RAM, 32 GB virtual disk |
+| Apps in TrueNAS | Immich 4.0.1 and Tailscale |
 
 ## How it fits together
 
@@ -48,6 +50,15 @@ TrueNAS gets its own address, so other devices see it as a separate machine on t
 **Why Proxmox and not just TrueNAS?** For a NAS alone, I could have installed TrueNAS straight onto the laptop. I first planned to use a separate device for each service, then decided to run everything on this one. Proxmox makes that possible.
 
 The full steps are in the [setup guide](docs/setup.md).
+
+## Photos with Immich and Tailscale
+
+[Immich](https://immich.app) is my own photo library, and [Tailscale](https://tailscale.com/kb/1483/truenas) is how I plan to reach it from anywhere. Both run as apps inside TrueNAS.
+
+![Immich and Tailscale running in TrueNAS](images/17-immich-tailscale-running.png)
+
+- **Why Tailscale:** it's a private VPN, so only devices signed in to my account can connect. I don't have to open any ports on my router. Immich's own docs [warn against](https://docs.immich.app/guides/remote-access/) forwarding its port straight to the internet.
+- **Watch out for RAM:** Immich [needs at least 6 GB and recommends 8 GB](https://docs.immich.app/install/requirements/). The whole TrueNAS VM has 8 GB, so this is tight.
 
 ## Challenges
 
@@ -117,13 +128,9 @@ I shut the laptop down and started it again. Proxmox came back by itself, but Tr
 
 ## Future plans
 
-### Immich, reachable from anywhere with Tailscale
+### Immich from anywhere
 
-I want to run [Immich](https://immich.app) as my own photo library, and open it from my phone wherever I am.
-
-- **Why Tailscale:** it's a private VPN, so only devices signed in to my account can connect. I don't have to open any ports on my router. Immich's own docs [warn against](https://docs.immich.app/guides/remote-access/) forwarding its port straight to the internet.
-- **The plan:** install Immich and [Tailscale](https://tailscale.com/kb/1483/truenas) as apps in TrueNAS, then sign in to Tailscale on my phone and PC.
-- **Watch out for RAM:** Immich [needs at least 6 GB and recommends 8 GB](https://docs.immich.app/install/requirements/). The whole TrueNAS VM has 8 GB, so this will be tight.
+Both apps are installed. Next I want to connect my phone to Tailscale and check that Immich opens when I'm away from home.
 
 ### More RAM
 
