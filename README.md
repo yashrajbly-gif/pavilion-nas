@@ -10,7 +10,7 @@ I started out wanting simple network storage. Along the way I learned how virtua
 
 - [x] Proxmox installed and online
 - [x] TrueNAS installed in a VM and reachable on my home network
-- [ ] 2 TB drive set up as a storage pool with a shared folder
+- [x] 2 TB drive set up as a storage pool with a shared folder
 - [x] Immich installed for photos
 - [x] Tailscale installed for private remote access
 - [ ] Immich tested from my phone away from home
