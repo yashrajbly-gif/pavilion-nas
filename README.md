@@ -11,7 +11,7 @@ I started out wanting simple network storage. Along the way I learned how virtua
 - [x] Proxmox installed and online
 - [x] TrueNAS installed in a VM and reachable on my home network
 - [x] 2 TB drive set up as a storage pool with a shared folder
-- [x] Immich installed for photos
+- [x] Immich installed and backing up photos from my phone
 - [x] Tailscale installed for private remote access
 - [ ] Immich tested from my phone away from home
 
@@ -56,6 +56,10 @@ The full steps are in the [setup guide](docs/setup.md).
 [Immich](https://immich.app) is my own photo library, and [Tailscale](https://tailscale.com/kb/1483/truenas) is how I plan to reach it from anywhere. Both run as apps inside TrueNAS.
 
 ![Immich and Tailscale running in TrueNAS](images/17-immich-tailscale-running.png)
+
+My phone backs up to it automatically. When I took this screenshot, 4,498 of 13,652 photos and videos were already on the server.
+
+<img src="images/18-immich-phone-backup.png" alt="The Immich app on my phone, with 4,498 of 13,652 photos and videos backed up" width="320">
 
 - **Why Tailscale:** it's a private VPN, so only devices signed in to my account can connect. I don't have to open any ports on my router. Immich's own docs [warn against](https://docs.immich.app/guides/remote-access/) forwarding its port straight to the internet.
 - **Watch out for RAM:** Immich [needs at least 6 GB and recommends 8 GB](https://docs.immich.app/install/requirements/). The whole TrueNAS VM has 8 GB, so this is tight.
