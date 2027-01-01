@@ -103,6 +103,16 @@ The VM needed the whole USB drive. Picking the wrong one could have wiped the la
 
 **Fix:** I used the drive's name from `/dev/disk/by-id/`, not `/dev/sda`. Short names like `sda` can change after a restart, but the ID is built from the drive's own model and serial number.
 
+### 6. TrueNAS didn't come back after a restart
+
+I shut the laptop down and started it again. Proxmox came back by itself, but TrueNAS didn't.
+
+**Cause:** the VM was still stopped. Proxmox only starts a VM by itself if **Start at boot** is turned on for it.
+
+**Fix:** I pressed **Start**, and TrueNAS began booting. It found both disks: the 32 GB system disk and the 2 TB drive. Turning on **Start at boot** in the VM's **Options** makes this automatic.
+
+![TrueNAS starting again in Proxmox, with the 32 GB and 2 TB disks listed](images/15-truenas-restarting.png)
+
 ## Future plans
 
 ### Immich, reachable from anywhere with Tailscale
